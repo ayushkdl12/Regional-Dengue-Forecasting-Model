@@ -1,0 +1,22 @@
+{
+  "solar_radiation_lag_52": 0.0,
+  "cases_rolling_mean_3": 0.0,
+  "rainfall_rolling_mean_3": 0.0,
+  "temp_rolling_mean_3": 0.0,
+  "rainfall_rolling_mean_6": 0.0,
+  "cases_rolling_std_6": 0.0,
+  "cum_rainfall_2m": 0.0,
+  "rainfall_lag1_x_temp_lag1": 0.0,
+  "temp_anomaly_3m": 0.000855,
+  "cases_rolling_std_12": 0.000855,
+  "population": 0.001282,
+  "max_temp_lag_4": 0.001709,
+  "solar_radiation": 0.004274,
+  "min_temp_lag_4": 0.00641,
+  "humidity_lag_8": 0.010256,
+  "month_cos": 0.010684,
+  "rainfall_lag_3": 0.011538,
+  "cases_rolling_mean_6": 0.020085,
+  "cases_rolling_std_3": 0.024786,
+  "cases_lag_1": 0.149573
+}

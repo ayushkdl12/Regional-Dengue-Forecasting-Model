@@ -1,0 +1,26 @@
+{
+  "method": "p75",
+  "thresholds": {
+    "p75": 300.25,
+    "p90": 814.4,
+    "mean2sd": 931.9969,
+    "who": 20.0,
+    "selected": 300.25,
+    "selected_method": "p75"
+  },
+  "outbreak_rate": 0.25301204819277107,
+  "n_province_months": 581,
+  "provinces": [
+    "Bagmati Province",
+    "Gandaki Province",
+    "Karnali Province",
+    "Koshi Province",
+    "Lumbini Province",
+    "Madhesh Province",
+    "Sudurpashchim Province"
+  ],
+  "date_range": {
+    "start": "2019-01-15",
+    "end": "2025-11-15"
+  }
+}

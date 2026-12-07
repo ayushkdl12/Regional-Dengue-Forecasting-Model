@@ -1,0 +1,127 @@
+{
+  "lstm": {
+    "cv_f1_mean": 0.2311,
+    "cv_f1_std": 0.3224,
+    "cv_auc_mean": 0.5,
+    "cv_auc_std": NaN,
+    "test_val_accuracy": 0.9348,
+    "test_metrics": {
+      "accuracy": 0.7928,
+      "precision": 0.1667,
+      "recall": 0.1333,
+      "f1": 0.1481,
+      "roc_auc": 0.7528,
+      "pr_auc": 0.2355,
+      "confusion_matrix": [
+        [
+          86,
+          10
+        ],
+        [
+          13,
+          2
+        ]
+      ]
+    }
+  },
+  "bi_lstm": {
+    "cv_f1_mean": 0.2428,
+    "cv_f1_std": 0.3457,
+    "cv_auc_mean": 0.5,
+    "cv_auc_std": NaN,
+    "test_val_accuracy": 0.8696,
+    "test_metrics": {
+      "accuracy": 0.8919,
+      "precision": 0.7143,
+      "recall": 0.3333,
+      "f1": 0.4545,
+      "roc_auc": 0.8264,
+      "pr_auc": 0.5105,
+      "confusion_matrix": [
+        [
+          94,
+          2
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    }
+  },
+  "gru": {
+    "cv_f1_mean": 0.3058,
+    "cv_f1_std": 0.3037,
+    "cv_auc_mean": 0.5,
+    "cv_auc_std": NaN,
+    "test_val_accuracy": 0.9348,
+    "test_metrics": {
+      "accuracy": 0.7477,
+      "precision": 0.2174,
+      "recall": 0.3333,
+      "f1": 0.2632,
+      "roc_auc": 0.7354,
+      "pr_auc": 0.2591,
+      "confusion_matrix": [
+        [
+          78,
+          18
+        ],
+        [
+          10,
+          5
+        ]
+      ]
+    }
+  },
+  "cnn_lstm": {
+    "cv_f1_mean": 0.3374,
+    "cv_f1_std": 0.3277,
+    "cv_auc_mean": 0.5,
+    "cv_auc_std": NaN,
+    "test_val_accuracy": 0.9348,
+    "test_metrics": {
+      "accuracy": 0.8468,
+      "precision": 0.4286,
+      "recall": 0.4,
+      "f1": 0.4138,
+      "roc_auc": 0.7812,
+      "pr_auc": 0.4451,
+      "confusion_matrix": [
+        [
+          88,
+          8
+        ],
+        [
+          9,
+          6
+        ]
+      ]
+    }
+  },
+  "transformer": {
+    "cv_f1_mean": 0.1991,
+    "cv_f1_std": 0.2701,
+    "cv_auc_mean": 0.5,
+    "cv_auc_std": NaN,
+    "test_val_accuracy": 0.913,
+    "test_metrics": {
+      "accuracy": 0.8649,
+      "precision": 0.5,
+      "recall": 0.0667,
+      "f1": 0.1176,
+      "roc_auc": 0.9326,
+      "pr_auc": 0.6069,
+      "confusion_matrix": [
+        [
+          95,
+          1
+        ],
+        [
+          14,
+          1
+        ]
+      ]
+    }
+  }
+}

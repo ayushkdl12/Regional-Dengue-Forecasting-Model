@@ -1,0 +1,27 @@
+[
+  {
+    "feature_1": "cases_rolling_slope_3",
+    "feature_2": "cases_seasonal_anomaly",
+    "mean_abs_interaction": 0.123544
+  },
+  {
+    "feature_1": "cases_rolling_slope_3",
+    "feature_2": "cases_rolling_mean_6",
+    "mean_abs_interaction": 0.04467
+  },
+  {
+    "feature_1": "cases_lag_2",
+    "feature_2": "cases_rolling_slope_3",
+    "mean_abs_interaction": 0.041255
+  },
+  {
+    "feature_1": "cases_rolling_slope_3",
+    "feature_2": "cases_lag1_x_temp_lag1",
+    "mean_abs_interaction": 0.040045
+  },
+  {
+    "feature_1": "cases_rolling_slope_3",
+    "feature_2": "rainfall_rolling_mean_6",
+    "mean_abs_interaction": 0.039829
+  }
+]

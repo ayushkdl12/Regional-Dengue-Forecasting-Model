@@ -1,0 +1,54 @@
+{
+  "n_features_total": 137,
+  "subsets": [
+    {
+      "name": "1_baseline_cases_lag1",
+      "n_features": 1,
+      "cv_auc_mean": 0.6842,
+      "cv_auc_std": 0.162,
+      "test_auc": 0.8234
+    },
+    {
+      "name": "2_lag_only",
+      "n_features": 22,
+      "cv_auc_mean": 0.7755,
+      "cv_auc_std": 0.2261,
+      "test_auc": 0.9454
+    },
+    {
+      "name": "3_lag_rolling",
+      "n_features": 49,
+      "cv_auc_mean": 0.7774,
+      "cv_auc_std": 0.227,
+      "test_auc": 0.9043
+    },
+    {
+      "name": "4_lag_rolling_climate",
+      "n_features": 60,
+      "cv_auc_mean": 0.7739,
+      "cv_auc_std": 0.2246,
+      "test_auc": 0.9117
+    },
+    {
+      "name": "5_add_temporal",
+      "n_features": 65,
+      "cv_auc_mean": 0.7739,
+      "cv_auc_std": 0.2246,
+      "test_auc": 0.9023
+    },
+    {
+      "name": "6_add_interactions",
+      "n_features": 76,
+      "cv_auc_mean": 0.7752,
+      "cv_auc_std": 0.2256,
+      "test_auc": 0.9058
+    },
+    {
+      "name": "7_full_set",
+      "n_features": 137,
+      "cv_auc_mean": 0.7636,
+      "cv_auc_std": 0.2225,
+      "test_auc": 0.8824
+    }
+  ]
+}

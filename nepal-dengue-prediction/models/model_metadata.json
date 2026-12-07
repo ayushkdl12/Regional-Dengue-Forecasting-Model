@@ -1,0 +1,30 @@
+{
+  "model_type": "RandomForestRegressor",
+  "features": [
+    "temperature",
+    "humidity",
+    "rainfall_mm",
+    "wind_speed",
+    "population_density",
+    "elevation",
+    "urbanization_rate",
+    "vector_index",
+    "previous_cases_1m",
+    "previous_cases_3m",
+    "month_sin",
+    "month_cos",
+    "ndvi",
+    "precipitation_lag1",
+    "rainfall_3m_avg",
+    "temp_max",
+    "temp_min",
+    "humidity_lag1"
+  ],
+  "target": "cases",
+  "rmse": 45.3,
+  "r2": 0.87,
+  "mae": 32.1,
+  "trained_date": "2025-07-15",
+  "n_estimators": 200,
+  "max_depth": 15
+}

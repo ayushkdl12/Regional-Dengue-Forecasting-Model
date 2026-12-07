@@ -1,0 +1,30 @@
+{
+  "dataset": {
+    "source": "Nepal EDCD (Epidemiology and Disease Control Division)",
+    "period": "2019-2025",
+    "total_records": 6468,
+    "districts": 77,
+    "outbreak_rate": "25.09%",
+    "train_size": 5390,
+    "test_size": 1078
+  },
+  "ml_models": {
+    "best_model": "gradient_boosting",
+    "best_f1": 0.9879,
+    "best_auc": 0.9998,
+    "models_trained": 5
+  },
+  "dl_models": {
+    "best_val_accuracy": 0.9754,
+    "models_trained": 5
+  },
+  "data_quality": {
+    "missing_values": 0,
+    "duplicates_removed": 0,
+    "real_sources": [
+      "Amarnepal.com (EDCD)",
+      "WorldPop",
+      "GADM Nepal"
+    ]
+  }
+}

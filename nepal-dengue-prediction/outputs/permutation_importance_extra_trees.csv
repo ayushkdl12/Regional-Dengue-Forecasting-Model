@@ -1,0 +1,16 @@
+,0
+cases_growth_rate,0.0
+cases_pct_change,0.0
+rainfall_rolling_mean_12,0.0
+cases_rolling_std_12,0.0
+humidity_x_temp,0.0
+pop_density_x_rainfall,0.0
+is_weekend_month,0.0
+rainfall_x_temp,0.0
+cases_lag_1,4.162504162508185e-06
+monsoon_indicator,3.330003330006548e-05
+cases_rolling_std_6,6.243756243757836e-05
+cases_rolling_mean_12,8.741258741259416e-05
+cases_rolling_std_3,0.00019147519147520996
+cases_rolling_mean_3,0.00032467532467532755
+prev_outbreak,0.002451714951714956
